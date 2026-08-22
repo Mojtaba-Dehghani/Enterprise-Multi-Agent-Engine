@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aiengine"
+version = "0.1.0"
+description = "UI Agent"
+requires-python = ">=3.9"
+dependencies = [
+    "langgraph",
+    "langchain-core",
+    "langsmith>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "langgraph-cli[inmem]",
+]

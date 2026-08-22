@@ -1,0 +1,32 @@
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: bold;
+  src: url("../Farsi_numeral/woff/IRANSansWeb(FaNum)_Bold.woff") format("woff");
+}
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 500;
+  src: url("../Farsi_numeral/woff/IRANSansWeb(FaNum)_Medium.woff")
+    format("woff");
+}
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 300;
+  src: url("../Farsi_numeral/woff/IRANSansWeb(FaNum)_Light.woff") format("woff");
+}
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 200;
+  src: url("../Farsi_numeral/woff/IRANSansWeb(FaNum)_UltraLight.woff")
+    format("woff");
+}
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: normal;
+  src: url("../Farsi_numeral/woff/IRANSansWeb(FaNum).woff") format("woff");
+}

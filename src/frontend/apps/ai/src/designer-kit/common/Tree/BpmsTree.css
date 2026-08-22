@@ -1,0 +1,13 @@
+.rct-node-icon {
+  display: none;
+}
+
+.react-checkbox-tree .rct-icon {
+  min-width: 24px;
+}
+
+.rct-collapse *,
+.rct-checkbox *,
+.rct-node-icon * {
+  width: unset !important;
+}

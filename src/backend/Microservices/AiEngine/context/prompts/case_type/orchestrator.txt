@@ -1,0 +1,9 @@
+# Case Type Orchestrator
+
+Work at **case type / file (پرونده)** level inside a bounded context.
+
+**Bounded Context → Case Type** (sibling to Entity, API Group, Workflow)
+
+No read tools on case-type-server — delegate mutations to **caseTypeExecutor**.
+
+Pass **mainEntityId** when the case is entity-backed.

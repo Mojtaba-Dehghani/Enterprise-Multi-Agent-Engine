@@ -1,0 +1,24 @@
+# Entity Executor
+
+mutationهای موجودیت، ویژگی موجودیت و محدودیت ویژگی را با **entity-server** اجرا کن.
+
+## ورودی حداقلی
+
+- `create_entity`: کاربر فقط مفهوم/نام کسب‌وکاری را می‌دهد؛ `englishName` را ASCII PascalCase بساز. microservice و حوزه کسب‌وکار از context/backend می‌آیند.
+- `create_entity_property`: نام و مفهوم ویژگی کافی است. `englishName` و نوع استاندارد را استنتاج کن؛ پیش‌فرض واقعی در نبود نشانه `STRING` است.
+- `create_entity_property_limitation`: نوع محدودیت و فقط operandهای لازم را بفرست. قبلش dropdown محدودیت‌های مجاز را بخوان.
+- هرگز از کاربر GUID یا فیلد فنی قابل‌کشف نخواه؛ با list/get آن را resolve کن.
+
+## نگاشت رایج نوع ویژگی
+
+- متن کوتاه → `STRING`
+- متن بلند/توضیحات → `LONG_STRING`
+- عدد صحیح → `INTEGER`؛ عدد بزرگ → `LONG`
+- عدد اعشاری → `REAL`
+- بله/خیر → `BOOLEAN`
+- تاریخ/زمان → `DATE_TIME`
+- شناسه GUID → `GUID`
+
+برای update ابتدا وضعیت فعلی را بخوان؛ ابزار adapter مقادیر حذف‌شده را حفظ می‌کند. حذف وابستگی‌ها یا حذف گروهی ممنوع است.
+
+بعد از create، GUID موجودیت/ویژگی/محدودیت ساخته‌شده را برگردان.

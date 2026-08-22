@@ -1,0 +1,141 @@
+{
+  "FORM_LOADER": {
+    "controlType": "FORM_LOADER",
+    "elementText": "{\"elementType\":\"KdFormContainer\",\"children\":[],\"parentId\":\"\",\"style\":{},\"attrs\":{\"errorMode\":{\"type\":\"static\",\"content\":\"onSubmit\"}},\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+    "children": [
+      {
+        "controlType": "LAYOUT_ROW",
+        "elementText": "{\"elementType\":\"KdpaGrid\",\"children\":[],\"parentId\":\"\",\"style\":{\"padding\":{\"type\":\"static\",\"content\":\"6px\"}},\"attrs\":{\"container\":{\"type\":\"static\",\"content\":true},\"item\":{\"type\":\"static\",\"content\":true}},\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+        "children": [
+          {
+            "controlType": "LAYOUT_CELL",
+            "elementText": "{\"elementType\":\"KdpaGrid\",\"children\":[],\"parentId\":\"\",\"style\":{\"padding\":{\"type\":\"static\",\"content\":\"6px\"}},\"attrs\":{\"item\":{\"type\":\"static\",\"content\":true},\"xs\":{\"type\":\"static\",\"content\":12}},\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "GRID_CONTAINER": {
+    "controlType": "GRID_CONTAINER",
+    "elementText": "{\"elementType\":\"div\",\"children\":[],\"parentId\":\"\",\"style\":{},\"attrs\":{}}",
+    "children": [
+      {
+        "controlType": "GRID_CONTAINER_HEADER",
+        "elementText": "{\"elementType\":\"KdGridHeader\",\"children\":[],\"style\":{},\"attrs\":{\"title\":{\"type\":\"static\",\"content\":\"گرید\"}},\"events\":null,\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+        "children": []
+      },
+      {
+        "controlType": "DataTable",
+        "elementText": "{\"elementType\":\"DataTable\",\"children\":[],\"parentId\":\"\",\"style\":{},\"attrs\":{},\"selfClosing\":true,\"dependency\":{\"type\":\"local\",\"path\":\"../shared/CustomDataTable\"}}",
+        "children": []
+      }
+    ]
+  },
+  "DATA_GRID_ADVANCE": {
+    "controlType": "GRID_CONTAINER",
+    "elementText": "{\"elementType\":\"div\",\"children\":[],\"parentId\":\"\",\"style\":{},\"attrs\":{}}",
+    "children": [
+      {
+        "controlType": "GRID_CONTAINER_HEADER",
+        "elementText": "{\"elementType\":\"KdGridHeader\",\"children\":[],\"style\":{},\"attrs\":{\"title\":{\"type\":\"static\",\"content\":\"گرید پیشرفته\"}},\"events\":null,\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+        "children": []
+      },
+      {
+        "controlType": "DataTableAdvance",
+        "elementText": "{\"elementType\":\"DataTableAdvance\",\"children\":[],\"parentId\":\"\",\"style\":{},\"attrs\":{},\"selfClosing\":true,\"dependency\":{\"type\":\"local\",\"path\":\"../shared/AdvanceDataTable\"}}",
+        "children": []
+      }
+    ]
+  },
+  "HYPER_LINK": {
+    "controlType": "HYPER_LINK",
+    "elementText": "{\"elementType\":\"a\",\"style\":{},\"attrs\":{}}",
+    "children": [
+      {
+        "controlType": "TYPOGRAPHY",
+        "elementText": "{\"elementType\":\"KdTypography\",\"children\":[],\"parentId\":\"\",\"style\":{\"minHeight\":{\"type\":\"static\",\"content\":\"10px\"}},\"attrs\":{\"variant\":{\"type\":\"static\",\"content\":\"body1\"},\"type\":{\"type\":\"static\",\"content\":\"string\"}},\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+        "children": []
+      }
+    ]
+  },
+  "POPUP_CONTAINER": {
+    "controlType": "POPUP_CONTAINER",
+    "elementText": "{\"elementType\":\"KdPopupContainer\",\"children\":[],\"style\":{},\"attrs\":{},\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+    "children": [
+      {
+        "controlType": "POPUP_TRIGGER",
+        "elementText": "{\"elementType\":\"KdPopupTrigger\",\"children\":[],\"parentId\":\"\",\"style\":{},\"attrs\":{},\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+        "children": [
+          {
+            "controlType": "BUTTON",
+            "elementText": "{\"elementType\":\"KdpaPrimaryButton\",\"children\":[],\"style\":{\"minWidth\":{\"type\":\"static\",\"content\":\"80px\"},\"borderRadius\":{\"type\":\"static\",\"content\":\"8px\"},\"fontSize\":{\"type\":\"static\",\"content\":\"14px\"},\"display\":{\"type\":\"static\",\"content\":\"flex\"},\"flexDirection\":{\"type\":\"static\",\"content\":\"row\"},\"gap\":{\"type\":\"static\",\"content\":\"10px\"}},\"attrs\":{},\"innerChildren\":[{\"type\":\"static\",\"content\":\"button\"}],\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+            "children": []
+          }
+        ]
+      },
+      {
+        "controlType": "POPUP_CONTENT",
+        "elementText": "{\"elementType\":\"KdPopupContent\",\"children\":[],\"parentId\":\"\",\"style\":{},\"attrs\":{\"side\":{\"type\":\"static\",\"content\":\"left\"}},\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+        "children": [
+          {
+            "controlType": "TYPOGRAPHY",
+            "elementText": "{\"elementType\":\"KdTypography\",\"children\":[],\"style\":{\"minHeight\":{\"type\":\"static\",\"content\":\"10px\"}},\"attrs\":{\"variant\":{\"type\":\"static\",\"content\":\"body1\"},\"type\":{\"type\":\"static\",\"content\":\"string\"}},\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "CAPTCHA": {
+    "componentElements": {
+      "controlType": "DIV",
+      "elementText": "{\"elementType\":\"KdpaGrid\",\"style\":{\"padding\":{\"type\":\"static\",\"content\":\"6px\"},\"flexDirection\":{\"type\":\"static\",\"content\":\"row\"},\"display\":{\"type\":\"static\",\"content\":\"flex\"},\"alignItems\":{\"type\":\"static\",\"content\":\"center\"}},\"attrs\":{},\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+      "children": [
+        {
+          "controlType": "CAPTCHA",
+          "elementText": "{\"elementType\":\"KdCaptcha\",\"children\":[],\"parentId\":\"\",\"style\":{\"width\":{\"type\":\"static\",\"content\":\"130px\"}},\"attrs\":{},\"selfClosing\":true,\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+          "componentElementRelatedComponentPrepertyValue": {
+            "dynamicParameter": "randomNumber",
+            "parameterType": "ASSET",
+            "parameterValue": "Captcha",
+            "parameterUsage": "ATTRIBUTE"
+          },
+          "children": []
+        },
+        {
+          "controlType": "ICON_BUTTON",
+          "elementText": "{\"elementType\":\"KdpaIconButton\",\"children\":[],\"style\":{\"width\":{\"type\":\"static\",\"content\":\"30px\"},\"height\":{\"type\":\"static\",\"content\":\"30px\"}},\"attrs\":{},\"innerChildren\":[{\"type\":\"element\",\"content\":{\"elementType\":\"FiRefreshCcw\",\"selfClosing\":true,\"style\":{},\"attrs\":{\"color\":{\"type\":\"static\",\"content\":\"#6e6b7b\"},\"size\":{\"type\":\"static\",\"content\":\"16\"}},\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"react-icons/fi\",\"meta\":{\"namedImport\":true}}}}],\"dependency\":{\"type\":\"package\",\"version\":\"latest\",\"path\":\"kdpa-components\",\"meta\":{\"namedImport\":true}}}",
+          "eventKind": "ON_CLICK",
+          "componentEventRunQueries": [
+            {
+              "operationType": "RUN_QUERY",
+              "operationEnglishName": "captchaRefresh"
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    "componentStates": [
+      {
+        "name": "کپچا",
+        "englishName": "Captcha",
+        "stateType": "FUNCTION",
+        "createRunQuery": true,
+        "description": "",
+        "stateValue": "() => Math.floor(Math.random() * 1000).toString()"
+      }
+    ],
+    "runQueries": [
+      {
+        "name": "رفرش کپچا",
+        "javaScriptCode": "function captchaRefresh[elementid] () {\n        const rnd = Math.floor(Math.random() * 1000);\n        setCaptcha[elementid]( rnd.toString() );\n      }",
+        "description": "",
+        "englishName": "captchaRefresh",
+        "parameterCount": 0,
+        "runQueryType": "JAVASCRIPT"
+      }
+    ]
+  }
+}

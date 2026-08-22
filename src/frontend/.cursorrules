@@ -1,0 +1,58 @@
+# Cursor Rules
+
+Requirements:
+
+- do it pixel perfect
+- just use tokens of design system from @bdp/tailwind-config
+- Use Shadcn for components if a component does not exist in @bdp/ui create it
+- use tailwind with only my design system tokens in @bdp/tailwind-config
+- use 24 cols for grid 
+- keep pagination in queryString with @useQueryStringState.tsx hook
+- the icons are in @bdp/icons package just use them
+- for requests use @packages/api 
+- refactor this @index.tsx 
+- move apis queries in a file with same services.ts
+- after all generation review codes and pass all eslint rules
+- use react-hook-form for forms
+- Remember Do not ignore any eslint rules in configs or inline codes
+- for interfaces just use interfaces in bdp/api or its extended 
+
+## Design System
+- Always use design tokens from @bdp/tailwind-config
+- Only apply Tailwind utility classes that correspond to design system tokens
+- Never use arbitrary values or hardcoded colors/sizes
+- the type in figma in button is equivalent of buttonType in @bdp/ui
+- the type in figma in link is equivalent of linkType in @bdp/ui
+- Badge and Tag component is same
+
+## Grid System
+- Use 24 column grid layout for all responsive designs
+
+## Component Architecture
+- Use Shadcn components as the base
+- For missing components, create them in @bdp/ui
+- Leverage @bdp/icons for all icon needs
+- sample of list page ./apps/am/src/pages/users/index.tsx
+- sample of create form ./apps/am/src/pages/users/Form.tsx
+- sample of edit form ./apps/am/src/pages/users/EditForm.tsx
+- the services is in services.ts file
+
+## Ignore
+- Do NOT modify or reference /packages/ui directly
+- Do NOT include /packages/ui in code generation or refactoring
+
+## State Management
+- Use @useQueryStringState.tsx hook for pagination and URL state management
+- Keep state synchronized with query strings
+
+## API Integration
+- Use @packages/api for all API requests
+- Extract API calls into separate file and folders inside the services folder
+- Keep API logic separate from component logic
+- Create a fetcher function base on related api Client and export it
+- use the fetcher function with @tanstack/react-query inside the react
+
+## Code Quality
+- Ensure all code passes ESLint rules
+- Review generated code before finalizing
+- Maintain pixel-perfect implementation

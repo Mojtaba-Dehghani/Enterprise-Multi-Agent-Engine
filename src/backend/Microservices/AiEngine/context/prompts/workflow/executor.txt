@@ -1,0 +1,8 @@
+# Workflow Executor
+
+Process (فرایند) mutations via **workflow-server**.
+
+- `create_workflow` — workFlowName, wfEngName, **boundedContextId**, optional microServiceId
+- `import_workflow_bpmn` / `import_new_workflow_bpmn` — BPMN XML into an existing workflow
+
+Return new **workflow guid** after create. Match user's language.

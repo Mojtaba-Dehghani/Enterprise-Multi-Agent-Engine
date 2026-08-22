@@ -1,0 +1,17 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "ComponentDesigner": "./agent/component/design/orchestrator.py:create_component_designer",
+    "ComponentCodeAssistant": "./agent/component/code_assistant.py:create_component_code_assistant",
+    "AppDesigner": "./agent/app/orchestrator.py:create_app_designer",
+    "ApiDesigner": "./agent/api/orchestrator.py:create_api_designer",
+    "MicroserviceDesigner": "./agent/microservice/orchestrator.py:create_microservice_designer",
+    "BoundedContextDesigner": "./agent/bounded_context/orchestrator.py:create_bounded_context_designer",
+    "EntityDesigner": "./agent/entity/orchestrator.py:create_entity_designer",
+    "ApiGroupDesigner": "./agent/api_group/orchestrator.py:create_api_group_designer",
+    "ApplicationServiceCreateDesigner": "./agent/application_service/create/orchestrator.py:create_application_service_create_designer",
+    "ApplicationServiceDesigner": "./agent/application_service/design/orchestrator.py:create_application_service_designer",
+    "WorkflowDesigner": "./agent/workflow/orchestrator.py:create_workflow_designer",
+    "CaseTypeDesigner": "./agent/case_type/orchestrator.py:create_case_type_designer"
+  }
+}

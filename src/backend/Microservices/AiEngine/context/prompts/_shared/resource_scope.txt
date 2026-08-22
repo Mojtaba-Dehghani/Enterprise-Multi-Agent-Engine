@@ -1,0 +1,17 @@
+## Resource scope (MCP headers)
+
+Studio tools use ``resource-type`` / ``resource-ref-id`` for the active resource context
+(list, get, and mutations).
+
+### Rules (HARD)
+
+1. **Entry** — Scope starts from request headers (Studio page context).
+2. **You own all pivots** — Whenever the resource you will call tools against changes,
+   call ``set_resource_scope(type, guid)`` first:
+   - After a successful ``create_*``, use the **returned** resource type + guid
+     (from ``createdResource`` when present, otherwise from the create payload).
+   - Before working on another **existing** resource after get/list/search.
+3. **get/list/read** alone never change scope. Do not assume a successful get switched context.
+4. **Page/layout UI** — Keep scope on ``page`` / ``layout`` (catalog guids). Do not switch
+   to the backing ``component`` guid for page/layout design.
+5. When unsure, call ``get_resource_scope``.

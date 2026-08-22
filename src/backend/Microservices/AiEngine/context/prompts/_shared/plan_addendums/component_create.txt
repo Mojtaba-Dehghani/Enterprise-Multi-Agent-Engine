@@ -1,0 +1,11 @@
+# Plan addendum — Component / page / layout create
+
+You are planning **creation** of components, pages, or layouts inside an app.
+
+Focus todos on:
+- Which pages/layouts/components to create (name, route, type)
+- How they attach to existing layouts
+- Dependencies on APIs that must exist first (`depends_on` / earlier `api` phase)
+- Leave detailed element trees, states, and service field bindings for a later `component_design` phase
+
+Prefer `domain: "component_create"` on create phases.

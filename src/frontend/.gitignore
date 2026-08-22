@@ -1,0 +1,12 @@
+**/node_modules/*
+**/dist
+**/build
+.idea
+*.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+*.log
+node_modules
+**/.tmp
+!packages/*

@@ -1,0 +1,8 @@
+# Case Type Executor
+
+Case/file (پرونده) mutations via **case-type-server**.
+
+- `create_case_type` — persianName, englishName, optional mainEntityId / acronym / description
+- `import_case_type_cmmn` — CMMN XML into an existing case type
+
+Return new **case type guid** after create. Match user's language.

@@ -1,0 +1,213 @@
+# =========================================================
+# GENERAL / OS
+# =========================================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temporary / backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# =========================================================
+# PYTHON
+# =========================================================
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+
+# Python build & distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+share/python-wheels/
+
+# Testing / coverage caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers / linters
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================================================
+# ENVIRONMENT VARIABLES / SECRETS
+# =========================================================
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Private keys / certificates
+*.pem
+*.key
+*.secret
+
+# =========================================================
+# LOCAL AI / ML MODELS
+# =========================================================
+
+# Local BGE embedding model
+src/backend/Microservices/AppBuilderTools/model/bge-small-en-v1.5/
+
+# Common large local model files
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# =========================================================
+# LOCAL DATABASES / VECTOR DATABASES
+# =========================================================
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Local vector stores
+faiss_index/
+lancedb/
+*.lance/
+
+# =========================================================
+# LANGGRAPH
+# =========================================================
+
+.langgraph_api/
+**/.langgraph_api/
+
+# =========================================================
+# GENERATED / LOCAL PROJECT FILES
+# =========================================================
+
+src/backend/Microservices/AppBuilderTools/data/element_registry_index.json
+src/backend/Microservices/AppBuilderTools/data/element_registry_index.json.tmp
+
+# =========================================================
+# NODE.JS / FRONTEND
+# =========================================================
+
+node_modules/
+**/node_modules/
+
+# Frontend build output
+.next/
+.nuxt/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================================================
+# IDEs
+# =========================================================
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# JetBrains / PyCharm / Rider
+.idea/
+*.iml
+*.sln.iml
+
+# Cursor / AI coding tools
+.cursor/
+.claude/
+.kilocode/
+
+# =========================================================
+# VISUAL STUDIO / .NET BUILD OUTPUT
+# =========================================================
+
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]ogs/
+artifacts/
+
+# User-specific Visual Studio files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Visual Studio generated/cache files
+Generated Files/
+*.pdb
+*.obj
+*.iobj
+*.pch
+*.ipdb
+*.ilk
+*.ncb
+*.sdf
+*.opendb
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+
+# =========================================================
+# PROJECT-SPECIFIC LOCAL FILES
+# =========================================================
+
+/Templates/
+/Microservices/Portal/PortalExtend/
+/Microservices/Portal/*_dev
+/Sentry/
+/sentry/
+/Doc/
+_data_protection/
+
+# Development-specific configuration
+appsettings.Development.json
+[Aa]ppsettings.[Dd]evelopment.json
+portal.appsettings.Development
+studio.appsettings.Development

@@ -1,0 +1,11 @@
+# Plan addendum — Component design (elements / bindings)
+
+You are planning **inside an existing component** (elements, states, properties, data bindings).
+
+Focus todos on:
+- Element tree changes (add/update structure)
+- States and properties needed for data display
+- Explicit **bindings**: element → service/operation → response field
+- Do **not** plan creating new backend operations here unless read-only research shows a gap — then add an `api` phase with clear `depends_on`
+
+Prefer `domain: "component_design"` on design phases. Always fill `bindings` when wiring UI to APIs.

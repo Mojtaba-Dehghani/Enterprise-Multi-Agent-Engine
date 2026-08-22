@@ -1,0 +1,21 @@
+{
+  "name": "ai",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "initial": "pnpm i",
+    "build:ai": "pnpm --filter=ai build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "tsup": "^8.5.0"
+  },
+  "dependencies": {
+    "globals": "^16.5.0"
+  }
+}

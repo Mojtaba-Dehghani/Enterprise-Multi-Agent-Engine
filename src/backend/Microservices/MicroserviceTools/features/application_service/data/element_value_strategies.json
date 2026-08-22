@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "defaultStrategy": "NONE",
+  "sourceTypes": [
+    "LOCAL_VARIABLE",
+    "INPUT_DTO",
+    "OUTPUT_DTO",
+    "CONSTANT_VALUE",
+    "USER_CONTEXT",
+    "ENUM_VALUE",
+    "ENTITY_PROPERTY",
+    "FORMULA",
+    "DATA_TRANSFER_OBJECT",
+    "ENTITY_OBJECT",
+    "SYSTEM_ENUM_VALUE",
+    "WORKFLOW_PROPERTIES_CONTEXT",
+    "GLOBAL_VARIABLE",
+    "ACTIVITIES",
+    "DECISION_DATA",
+    "LIST_LINQ",
+    "WORKFLOW_ENTITY_PROPERTY",
+    "NEXT_STEP",
+    "ENTITY_PROPERTY_FROM_METHOD",
+    "FACT",
+    "PROJECT_KEY",
+    "GLOBAL_VARIABLE_CODE",
+    "WORKFLOW_ENUM_VALUE",
+    "LAST_PROCESS_RESULT",
+    "PROCESS_RESULT",
+    "ACTOR_GUID",
+    "COMMON_RESOURCE",
+    "ENTITY_METHOD"
+  ],
+  "strategies": {
+    "NONE": {
+      "mode": "NONE",
+      "configureBeforeSync": [],
+      "syncAction": null,
+      "initializationMode": "NONE",
+      "autoMapPolicy": "NEVER",
+      "identityFields": [],
+      "supportsManualItems": false,
+      "supportsReorder": false,
+      "supportsBaseDtoSync": false,
+      "outputMode": "NONE",
+      "supportedSources": []
+    },
+    "SYNC_INPUT_DTO": {
+      "mode": "SYNC_INPUT_DTO",
+      "configureBeforeSync": ["applicationServiceId"],
+      "syncAction": "applicationServiceElement_valueSync",
+      "initializationMode": "SYNC",
+      "autoMapPolicy": "EXACT_COMPATIBLE",
+      "identityFields": ["dtoPropertyId", "englishName", "name"],
+      "supportsManualItems": false,
+      "supportsReorder": false,
+      "supportsBaseDtoSync": false,
+      "outputMode": "RESULT_VARIABLE",
+      "supportedSources": "ALL"
+    },
+    "SYNC_SYSTEM_DTO": {
+      "mode": "SYNC_SYSTEM_DTO",
+      "configureBeforeSync": ["applicationServiceId"],
+      "syncAction": "applicationServiceElement_valueSync",
+      "initializationMode": "SYNC",
+      "autoMapPolicy": "EXACT_COMPATIBLE",
+      "identityFields": ["systemDtoPropertyId", "englishName", "name"],
+      "supportsManualItems": false,
+      "supportsReorder": false,
+      "supportsBaseDtoSync": false,
+      "outputMode": "RESULT_VARIABLE",
+      "supportedSources": "ALL"
+    },
+    "SYNC_ENTITY_METHOD": {
+      "mode": "SYNC_ENTITY_METHOD",
+      "configureBeforeSync": ["entityMethodId"],
+      "syncAction": "applicationServiceElement_valueSync",
+      "initializationMode": "SYNC",
+      "autoMapPolicy": "EXACT_COMPATIBLE",
+      "identityFields": ["entityMethodInputId", "englishName", "name"],
+      "supportsManualItems": false,
+      "supportsReorder": false,
+      "supportsBaseDtoSync": false,
+      "outputMode": "RESULT_VARIABLE",
+      "supportedSources": "ALL"
+    },
+    "SYNC_BASE_DTO": {
+      "mode": "SYNC_BASE_DTO",
+      "configureBeforeSync": ["localVariableDtoPropertyId"],
+      "syncAction": "applicationServiceElement_valueSyncBaseDto",
+      "initializationMode": "SYNC_WITH_DTO",
+      "autoMapPolicy": "EXACT_COMPATIBLE",
+      "identityFields": ["dtoPropertyId", "englishName", "name"],
+      "supportsManualItems": false,
+      "supportsReorder": false,
+      "supportsBaseDtoSync": true,
+      "outputMode": "RESULT_VARIABLE",
+      "supportedSources": "ALL"
+    },
+    "CONNECTOR_PARAMETERS": {
+      "mode": "CONNECTOR_PARAMETERS",
+      "configureBeforeSync": [],
+      "syncAction": "applicationServiceElementValue_initializeConnectorParameters",
+      "initializationMode": "ON_CREATE_WITH_FALLBACK",
+      "autoMapPolicy": "NEVER",
+      "identityFields": [
+        "connectorParameterDefinitionId",
+        "parameterKey",
+        "englishName",
+        "name"
+      ],
+      "supportsManualItems": true,
+      "supportsReorder": true,
+      "supportsBaseDtoSync": false,
+      "outputMode": "RESULT_VARIABLE",
+      "supportedSources": "ALL"
+    },
+    "SET_VALUE": {
+      "mode": "SET_VALUE",
+      "configureBeforeSync": ["setValueType"],
+      "syncAction": "applicationServiceElementValue_setValueCreate",
+      "initializationMode": "SET_VALUE",
+      "autoMapPolicy": "NEVER",
+      "identityFields": ["dtoPropertyId", "entityPropertyId", "englishName", "name"],
+      "supportsManualItems": false,
+      "supportsReorder": false,
+      "supportsBaseDtoSync": false,
+      "outputMode": "NONE",
+      "supportedSources": "ALL"
+    },
+    "MANUAL_COLLECTION": {
+      "mode": "MANUAL_COLLECTION",
+      "configureBeforeSync": [],
+      "syncAction": null,
+      "initializationMode": "MANUAL",
+      "autoMapPolicy": "NEVER",
+      "identityFields": ["parameterKey", "englishName", "name", "guid"],
+      "supportsManualItems": true,
+      "supportsReorder": true,
+      "supportsBaseDtoSync": false,
+      "outputMode": "NONE",
+      "supportedSources": "ALL"
+    }
+  },
+  "familyDefaults": {
+    "CONNECTOR": "CONNECTOR_PARAMETERS",
+    "CONTROL_FLOW": "NONE",
+    "CUSTOM": "NONE",
+    "DATA_BASE_REPOSITORY": "NONE",
+    "DATA_BASE_REQUESTS": "NONE",
+    "ENTITY": "SYNC_INPUT_DTO",
+    "FILE": "SYNC_SYSTEM_DTO",
+    "LINQ": "NONE",
+    "LOGGING": "NONE",
+    "NOTIFICATION": "SYNC_SYSTEM_DTO",
+    "SERIALIZATION": "NONE",
+    "SYSTEM_SERVICE": "SYNC_INPUT_DTO",
+    "VARIABLE": "NONE",
+    "WORKFLOW": "SYNC_INPUT_DTO"
+  },
+  "elementOverrides": {
+    "APPLICATION_INSTANCE_CONTEXT_METHODS": "SYNC_SYSTEM_DTO",
+    "BEHAVIOR_ENTITY": {
+      "strategy": "SYNC_ENTITY_METHOD",
+      "configureBeforeSync": ["entityId", "entityMethodId"]
+    },
+    "DECLARE_VARIABLE": {
+      "strategy": "SET_VALUE",
+      "configureBeforeSync": ["propertyType", "setValueType"]
+    },
+    "DECISION_PROCESS": "NONE",
+    "DECISION_TABLE": "NONE",
+    "EXECUTE_UPDATE": "MANUAL_COLLECTION",
+    "FIRST_OR_DEFAULT": {
+      "strategy": "SYNC_INPUT_DTO",
+      "configureBeforeSync": ["dtoId"],
+      "supportsBaseDtoSync": true
+    },
+    "FIRST_LINQ": "SYNC_BASE_DTO",
+    "FIRST_OR_DEFAULT_LINQ": "SYNC_BASE_DTO",
+    "LIST": {
+      "strategy": "SYNC_INPUT_DTO",
+      "configureBeforeSync": ["dtoId"]
+    },
+    "LIST_SYSTEM_ENTITY": {
+      "strategy": "SYNC_SYSTEM_DTO",
+      "configureBeforeSync": ["entityId", "applicationServiceId"]
+    },
+    "LIST_ENTITY_CONDITION": "NONE",
+    "LIST_REMOTE_ENTITY_CONDITION": "NONE",
+    "LIST_SYSTEM_ENTITY_CONDITION": "NONE",
+    "LOG_TRACE": "MANUAL_COLLECTION",
+    "REST_CONNECTOR": "CONNECTOR_PARAMETERS",
+    "RETURN": "MANUAL_COLLECTION",
+    "SET_VARIABLE": {
+      "strategy": "SET_VALUE",
+      "configureBeforeSync": ["leftVariableAssignmentId", "setValueType"]
+    },
+    "SQL_CONNECTOR": "CONNECTOR_PARAMETERS",
+    "SYSTEM_APPLICATION_SERVICE": {
+      "strategy": "SYNC_SYSTEM_DTO",
+      "configureBeforeSync": ["applicationServiceId"]
+    },
+    "WORKFLOW_INSTANCE_CONTEXT_METHODS": "SYNC_SYSTEM_DTO",
+    "ZIP_FILE_CONNECTOR": "CONNECTOR_PARAMETERS"
+  }
+}

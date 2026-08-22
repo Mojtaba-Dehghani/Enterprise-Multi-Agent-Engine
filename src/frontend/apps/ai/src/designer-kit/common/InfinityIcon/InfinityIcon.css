@@ -1,0 +1,42 @@
+.infinity-icon {
+  display: block;
+  color: rgb(6, 31, 255);
+  margin-bottom: 2px;
+  box-shadow: none;
+  filter: none;
+}
+
+
+.infinity-path {
+  stroke-dasharray: 90;
+  stroke-dashoffset: 90;
+  animation:
+    draw 2s ease-in-out infinite alternate,
+    glow 2s linear infinite;
+}
+
+@keyframes draw {
+  0% {
+    stroke-dashoffset: 75;
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.8;
+  }
+}
+
+@keyframes glow {
+  0% {
+    stroke: url(#energyGradient);
+  }
+  50% {
+    filter: drop-shadow(0 0 6px currentColor);
+  }
+  100% {
+    stroke: url(#energyGradient);
+  }
+}

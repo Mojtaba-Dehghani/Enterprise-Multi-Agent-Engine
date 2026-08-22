@@ -1,0 +1,11 @@
+# Plan addendum — API domain
+
+You are planning inside the **API / services** domain for this app.
+
+Focus todos on:
+- API groups and operations (method + path)
+- Import from swagger/OpenAPI via upload session when relevant
+- Request/response contracts and DTOs the frontend will need
+- Do **not** invent UI element trees or page routes here — if UI work is needed, put it in a later phase with `domain: "component_create"` or `component_design` and keep bindings explicit
+
+Prefer `domain: "api"` on API phases.

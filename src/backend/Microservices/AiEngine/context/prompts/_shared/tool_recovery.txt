@@ -1,0 +1,23 @@
+## Tool errors
+
+When a tool returns an error (`success: false`, upstream failure, or exception text), read the full message before deciding the next step. Do not ignore tool errors.
+
+## Final result verification (HARD — all AiEngine tasks)
+
+Before the final response, perform one proportionate verification pass against
+the user's original request. This is a final phase, not a check after every
+operation.
+
+- Convert the request into concrete acceptance criteria and compare each one
+  with authoritative tool output or the actual persisted/read-back result.
+- For mutation tasks, inspect the final resource/tree/state when a read tool is
+  available; do not infer success only from the plan or intended tool inputs.
+- Check counts, identities, hierarchy/relationships, required children,
+  duplicate semantic items, configured values, and bindings relevant to the
+  request.
+- Reconcile tool errors and partial successes before claiming completion.
+- The final summary must describe what the verified output actually contains,
+  not what was intended. Never report success when observed output conflicts
+  with the request.
+- If verification is unavailable, explicitly state what could not be verified
+  and do not present it as confirmed.

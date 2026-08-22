@@ -1,0 +1,16 @@
+{
+  "sidebar": {
+    "left": {
+      "property_tab": {
+        "dramatic_elements": "Additional elements are available in this section.",
+        "form": "The elements required for the form are in this section.",
+        "layout": "In general, Layouts are used to delimit the features on the page. In other words, this section helps to correctly arrange the page components by creating regular blocks."
+      }
+    },
+    "right": {
+      "style_tab": {
+        "text_align": "Using this option, you can set the text alignment to left, center, or right."
+      }
+    }
+  }
+}

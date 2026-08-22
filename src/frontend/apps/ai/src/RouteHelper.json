@@ -1,0 +1,47 @@
+{
+  "sidebar": {
+    "left": {
+      "property_tab": {
+        "container": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/TabContainer?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false",
+        "dramatic_elements": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Button?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false",
+        "form": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_CheckBox?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false",
+        "layout": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/v_anvaa_aan_Layout?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false"
+      }
+    },
+    "right": {
+      "property_tab": {
+        "Dropdown": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_DropDown?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "alert": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Alert?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "aria_label": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/v_anvaa_aan_Layout?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#propert",
+        "button": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Button?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false&#Properties",
+        "date_picker": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_DatePicker?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "file_browse": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_FileBrowse?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "file_browse_advanced": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/FileBrowserAdvance?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "frame_Breakpoint": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/v_anvaa_aan_Layout?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false",
+        "html_editor": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/HtmlEditor?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "icon": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/Icon?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "icon_button": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_IconButton?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "image_box": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Imagebox?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "label": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Label?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "link": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Hyperlink?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "modal": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/Modal?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "pie_chart": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_PieChart?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "radio_list_dynamic": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Radio?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false",
+        "radio_list_static": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Radio?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false",
+        "radio_list_validation": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Radio?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "switch": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Switch?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false&#Properties",
+        "tagboxInput-input": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/TagboxInput?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "text_input_daynamic_prop": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_TextInput?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false&#Properties",
+        "text_input_validation": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_TextInput?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false&#Properties",
+        "time_picker": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/Timepicker?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "tooltip": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/Tooltip?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "tree_form": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/TreeForm?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false&#Properties",
+        "typography": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_Typography?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties",
+        "validation": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/ajzae-amvmy/kntrl_CheckBox?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Properties"
+      },
+      "style_tab": {
+        "style": "/docs/nsl-dv/mhyt-trahy/prtal-trahy-vast-karbry/trah-vast-karbry/DesignPage?f=Product%3Aنسل_دو%20Product%3Aنسل_یک%20!%20%26&d_f=false#Styles"
+      }
+    }
+  }
+}

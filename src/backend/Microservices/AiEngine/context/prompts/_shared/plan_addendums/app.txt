@@ -1,0 +1,11 @@
+# Plan addendum — App domain
+
+You are planning at the **App** level (create/edit app, then high-level structure).
+
+Focus todos on:
+- App create/update and settings
+- Default page / routing at app scope
+- Which pages, layouts, or API imports come next (as separate phases)
+- Defer deep element trees and field bindings to `component_design` phases
+
+Prefer `domain: "app"` on app-level phases; subsequent create/design work gets its own phase domains.

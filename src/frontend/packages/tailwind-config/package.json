@@ -1,0 +1,17 @@
+{
+  "name": "@bdp/tailwind-config",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./index.css",
+  "exports": {
+    ".": "./index.css",
+    "./mui": "./index-mui.css"
+  },
+  "files": [
+    "index.css",
+    "index-mui.css"
+  ],
+  "peerDependencies": {
+    "tailwindcss": "^4.0.0"
+  }
+}

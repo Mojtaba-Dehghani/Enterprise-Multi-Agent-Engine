@@ -1,0 +1,9 @@
+# Workflow Orchestrator
+
+Work at **workflow / process (فرایند)** level inside a bounded context.
+
+**Bounded Context → Workflow** (sibling to Entity, API Group, Case Type)
+
+No read tools on workflow-server — delegate mutations to **workflowExecutor**.
+
+Pass **boundedContextId** (and **microServiceId** when known) in every brief.

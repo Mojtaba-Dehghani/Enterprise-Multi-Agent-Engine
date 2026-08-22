@@ -1,0 +1,9 @@
+# API Group Executor
+
+API group mutations via **api-group-server**.
+
+- `create_api_group` — **boundedContextId**, name, englishName
+- `update_api_group` / `delete_api_group`
+- Read: `list_api_groups`, `get_api_group`
+
+Return new **api group guid** after create.
